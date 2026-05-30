@@ -1,0 +1,15 @@
+naf - for OBi100/OBi110
+
+Installation instructions:
+  * Install OBi1-1-3-0-2886-naf8.fw
+
+Changes:
+  * add globalsign cert (root for GIAG3)
+  * remove firmware downgrade check
+  * oauth token request override (not that xmpp works anymore)
+  * syslog key/cert dump during backup
+
+--------------------------------------------------------------------------------
+
+https://www.obifirmware.com/fw/OBi1-1-3-0-2886-naf8.fw
+  MD5: e0496c80d5f308ace35871412ba62133

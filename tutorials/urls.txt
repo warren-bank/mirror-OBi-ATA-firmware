@@ -1,0 +1,14 @@
+https://docs.google.com/document/d/1_6k0-z18mzHbj0y_vmph_yk5b-FCqqaPNSScAQU5wjM/edit?usp=sharing
+  filename: OBi2xx_3xx firmware update.pdf
+  summary:  OBi2xx/3xx devices
+  firmware: arrynrob
+
+https://docs.google.com/document/d/1TTWPpZ8BVYzRjNLHEKEf50IPmPyaOah1XMJZAIhgzQw/edit?usp=sharing
+  filename: Obi10xx firmware update.pdf
+  summary:  OBi10xx devices'
+  firmware: olisom
+
+https://docs.google.com/document/d/142HOI5pqUHc-6qCbLTm2twVDe-80PopUZIAMVXlIz2U/edit?usp=sharing
+  filename: Obi21xx firmware update.pdf
+  summary:  OBi21xx devices
+  firmware: taoman

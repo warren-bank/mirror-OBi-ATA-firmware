@@ -1,0 +1,28 @@
+ssyspro - for OBi5 series
+
+Installation instructions:
+  * Install OBi5xx-4-0-5-7707-noshell-signed.fw
+  * Install OBi500-4-0-5-5903EX-ssyspro6.fw
+
+Changes:
+  * enable dropbear ssh server.
+    - username: "root"
+    - password: "obi"
+  * patch OBiapp to bypass "zero touch" forced configuration.
+    added clear_zt_params util to clear old zero touch params.
+  * patch OBiapp to bypass signed firmware check when loading new fw
+  * patch OBiapp to bypass GVSIP provisioning lock
+  * patch OBiapp to fix the bug where OBi forgot to set the TLS SNI hostname resulting in "No Response From Server" when attempting to connect to GV
+  * NEW: add GV config instructions to webgui
+  * NEW: make full root Certificate Authority list user-editable at /scratch/rootca.pem
+    (by default symlinked to 2024-11-26 mozilla/curl root CA list from curl.se/ca/cacert-2024-11-26.pem)
+
+--------------------------------------------------------------------------------
+
+https://www.obifirmware.com/fw/OBi5xx-4-0-5-7707-noshell-signed.fw
+  MD5: 0205d029107d603379eaba37ca6d3956
+
+https://www.obifirmware.com/fw/OBi500-4-0-5-5903EX-ssyspro6.fw
+  ssyspro
+  date: 2024-12-13
+  MD5: 2a9b9b62a2d2b8602ab356222079fe46

@@ -1,0 +1,45 @@
+arrynrob - for OBi200/OBi202/OBi212/OBi300/OBi302/OBi312
+
+If your current firmware version is less than 5853, just flash arrynrob directly.
+
+If your firmware is 6259 or greater, you must install stock 5921EX first, then install bypass-uboot-mod.
+
+If your firmware is >= 5853 and < 6259, you must bypass uboot by installing bypass-uboot-mod.
+Then, you can install arrynrob.
+DO NOT flash bypass-uboot-mod from 6259 or above, or you will be going to recovery mode
+(which also allows you to flash any firmware you want, but it just doesn't look as cool).
+
+Please read above installation instructions before install arrynrob!
+
+Changes (2024-12-11):
+  * update clear_zt_params and param_dump to support hw_vers 1.5
+  * the changes from arrynrob10:
+  * enable dropbear ssh server. default root passwd = "obi".
+  * NEW: included a version of wget that supports https
+  * patch OBiapp to bypass "zero touch" forced configuration. added clear_zt_params util to clear old zero touch params
+  * patch OBiapp to use /scratch/contacts.xml for caller id number to name translation lookup.
+  * patch OBiapp to bypass signed firmware check when loading new fw
+  * patch OBiapp to bypass GVSIP provisioning lock
+  * patch OBiapp to bypass 30x models GV initialization block
+  * add Google Voice config instructions to webgui
+  * changed GV AuthPassword override format to only require the refresh_token itself
+    (backward compatibility mode is enabled if AuthPassword begins with "client=" so no config changes are required)
+  * NEW: make full root Certificate Authority list user-editable at /scratch/rootca.pem
+    (by default symlinked to 2024-11-26 mozilla/curl root CA list from curl.se/ca/cacert-2024-11-26.pem)
+  * NEW: attempt to autorecover from broken /scratch partition
+
+--------------------------------------------------------------------------------
+
+http://fw.obihai.com/OBi202-3-2-2-5921EX-332148940.fw
+https://www.obifirmware.com/fw/OBi202-3-2-2-5921EX-332148940.fw
+  stock 5921EX
+  MD5: 05d40bb42fd2661ed0d17a55da453404
+
+https://www.obifirmware.com/fw/OBi302-3-2-2-6259-signed-fw-bypass-uboot-mod.fw
+  bypass-uboot-mod
+  MD5: 59229dd211edb52d9f2e49729cee9794
+
+https://www.obifirmware.com/fw/OBi2xx-3-2-2-8680EX-arrynrob13.fw
+  arrynrob
+  date: 2024-12-11
+  MD5: b438e5161220e1e7c161e005de1d6bb6

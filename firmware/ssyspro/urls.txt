@@ -1,0 +1,2 @@
+https://www.obifirmware.com/fw/OBi5xx-4-0-5-7707-noshell-signed.fw
+https://www.obifirmware.com/fw/OBi500-4-0-5-5903EX-ssyspro6.fw

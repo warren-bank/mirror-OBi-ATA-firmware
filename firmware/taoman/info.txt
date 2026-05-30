@@ -1,0 +1,40 @@
+taoman - for OBi2000 series
+
+Installation instructions:
+  * Install stock 4983.
+  * Install OBi2000-6-2-3-4907-signature-bypass.fw
+  * Install OBi2000-6-2-3-5330-taoman3.fw
+
+Changes:
+
+  * enable dropbear ssh server.
+    - username: "root"
+    - password: "obi"
+  * patch OBiapp to bypass "zero touch" forced configuration.
+    added clear_zt_params util to clear old zero touch params.
+  * patch OBiapp to bypass signed firmware check when loading new fw
+  * patch OBiapp to bypass GVSIP provisioning lock
+  * NEW: fix audio problem during conference calls
+  * NEW: add Google Voice config instructions to webgui
+  * NEW: changed GV AuthPassword override format to only require the refresh_token itself
+    (backward compatibility mode is enabled if AuthPassword being with "client=" so no config changes are required)
+  * NEW: make full root Certificate Authority list user-editable at /scratch/rootca.pem
+    (by default symlinked to 2024-11-26 mozilla/curl root CA list from curl.se/ca/cacert-2024-11-26.pem)
+
+Mod implemented using a new technique of adding code to the padding at the end of an ELF segment
+instead of overwriting functions inline, because this fw uses oauth in more places.
+
+--------------------------------------------------------------------------------
+
+http://fw.obihai.com/OBi2000-6-2-3-4983.fw
+https://web.archive.org/web/*/http://fw.obihai.com/OBi2000-6-2-3-4983.fw
+https://web.archive.org/web/20240927054712if_/http://fw.obihai.com/OBi2000-6-2-3-4983.fw
+https://web.archive.org/web/20241001164324if_/http://fw.obihai.com/OBi2000-6-2-3-4983.fw
+  stock 4983
+  MD5: 4fcc23d205f37815fc4485dec976f0bc
+
+https://www.obifirmware.com/fw/OBi2000-6-2-3-4907-signature-bypass.fw
+  MD5: 24d0bcad8601d96b5f6b05120181c967
+
+https://www.obifirmware.com/fw/OBi2000-6-2-3-5330-taoman3.fw
+  MD5: c403c79f49e3694e72a40da93c770c01

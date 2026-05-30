@@ -1,0 +1,6 @@
+https://www.obifirmware.com/fw/EnableGVSIPWithoutOBiTALK.xml
+https://www.obifirmware.com/fw/EnableGVSIPWithoutOBiTALK_SP2.xml
+https://www.obifirmware.com/fw/EnableGVSIPWithoutOBiTALK_SP3.xml
+https://www.obifirmware.com/fw/EnableGVSIPWithoutOBiTALK_SP4.xml
+https://www.obifirmware.com/fw/EnableGVSIPWithoutOBiTALK_SP5.xml
+https://www.obifirmware.com/fw/EnableGVSIPWithoutOBiTALK_SP6.xml

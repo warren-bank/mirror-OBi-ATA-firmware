@@ -1,0 +1,29 @@
+https://www.obifirmware.com/
+
+https://broadbandbulletin.com/t/voip-tech-chat
+
+--------------------------------------------------------------------------------
+
+summary:
+
+The following firmware DOES work with Google Voice:
+  * arrynrob
+    - for: OBi200/OBi202/OBi212/OBi300/OBi302/OBi312
+  * taoman
+    - for: OBi2000 series
+  * olisom
+    - for: OBi1022/OBi1032/OBi1062
+  * ssyspro
+    - for: OBi5 series
+
+The following firmware does NOT work with Google Voice:
+  * aa2k
+    - for: VVX D230
+  * naf
+    - for: OBi100/OBi110
+
+--------------------------------------------------------------------------------
+
+related discussions:
+
+https://broadbandbulletin.com/d/2659-vvx-d230/2

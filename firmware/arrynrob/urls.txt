@@ -1,0 +1,3 @@
+https://www.obifirmware.com/fw/OBi202-3-2-2-5921EX-332148940.fw
+https://www.obifirmware.com/fw/OBi302-3-2-2-6259-signed-fw-bypass-uboot-mod.fw
+https://www.obifirmware.com/fw/OBi2xx-3-2-2-8680EX-arrynrob13.fw
